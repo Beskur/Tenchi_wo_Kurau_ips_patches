@@ -14,7 +14,7 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 
 - Tenchi_wo_Kurau_(J)_KanjiV3.ips<br>
 1.武將姓名漢字修正為標準字型的繁體中文，例如関羽>關羽<br>
-2.修正原版錯誤：第4章武將許攸(キョユウ)誤植為許收(キョシュウ)
+2.修正原版錯誤：第4章武將許攸(キョユウ)被誤植為許收(キョシュウ)
 
 - Tenchi_wo_Kurau_(J)_MoveSPD160.ips<br>
 地圖上的移動速度x1.6倍
@@ -24,7 +24,7 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 
 - Tenchi_wo_Kurau_(J)_JiaXu_ZhangHe_PangDe_GuanXing_ZhangBao.ips<br>
 1.在事件戰役後可於野戰招募賈詡、張郃<br>
-2.修正原版錯誤：龐德章節錯置(第6章武將被放到第8章)<br>
+2.修正原版錯誤：第6章武將龐德章節被錯置到第8章<br>
 3.關興、張苞加入後可離隊
 
 - Tenchi_wo_Kurau_(J)_InvAutoSort.ips<br>
