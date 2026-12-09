@@ -8,12 +8,13 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 
 以下分別是10個patch的介紹：<br>
 
-- Tenchi_wo_Kurau_(J)_StatusSPD.ips<br>
-讓武將狀態列能夠顯示「速度」這項隱藏屬性
+- Tenchi_wo_Kurau_(J)_StatusSPDV2.ips<br>
+1.讓武將狀態列能夠顯示「速度」這項隱藏屬性<br>
+2.修正原版第8章司馬懿政變事件後，武將狀態畫面的肖像會左右顛倒的bug
 
 - Tenchi_wo_Kurau_(J)_KanjiV3.ips<br>
 1.武將姓名漢字修正為標準字型的繁體中文，例如関羽>關羽<br>
-2.修正第4章武將姓名許收(キョシュウ)為許攸(キョユウ)
+2.修正原版第4章武將姓名許收(キョシュウ)為許攸(キョユウ)
 
 - Tenchi_wo_Kurau_(J)_MoveSPD160.ips<br>
 地圖上的移動速度x1.6倍
@@ -23,7 +24,7 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 
 - Tenchi_wo_Kurau_(J)_JiaXu_ZhangHe_PangDe_GuanXing_ZhangBao.ips<br>
 1.在事件戰役後可於野戰招募賈詡、張郃<br>
-2.修正龐德章節錯置(從第8章修正到第6章)<br>
+2.修正原版龐德章節錯置(從第8章修正到第6章)<br>
 3.關興、張苞加入後可離隊
 
 - Tenchi_wo_Kurau_(J)_InvAutoSort.ips<br>
@@ -35,7 +36,7 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 
 - Tenchi_wo_Kurau_(J)_LevelCap50.ips<br>
 1.等級上限鎖在LV50，以免越界誤讀6502指令為升級門檻造成程式錯亂<br>
-2.修正第7章建安城老木之枝的bug
+2.修正原版第7章建安城老木之枝的bug
 
 - Tenchi_wo_Kurau_(J)_TownShopSigns.ips<br>
 城鎮中各店鋪門口增加招牌，以增加辨識度
