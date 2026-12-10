@@ -25,7 +25,7 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 - Tenchi_wo_Kurau_(J)_JiaXu_ZhangHe_PangDe_GuanXing_ZhangBao.ips<br>
 1.在事件戰役後可於野戰招募賈詡、張郃<br>
 2.修正原版錯誤：第6章武將龐德章節被錯置到第8章<br>
-3.關興、張苞加入後可離隊
+3.關興、張苞、諸葛亮加入後可離隊
 
 - Tenchi_wo_Kurau_(J)_InvAutoSort.ips<br>
 物品自動排序，將已裝備物品(加*號)全部移到物品欄最前方，戰鬥中亦然
