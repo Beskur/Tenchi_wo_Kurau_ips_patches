@@ -1,5 +1,5 @@
 # Tenchi_wo_Kurau_ips_patches
-FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) 強化patch	by beskur 20261206
+FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) 強化patch	by beskur 20261210
 
 - Tenchi_wo_Kurau_(J)_AllInOne.ips<br>
 一次打包10個patch(分別功能如下描述)，不想逐個處理的話直接選用本patch<br>
