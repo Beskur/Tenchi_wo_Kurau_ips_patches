@@ -40,7 +40,8 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 2.修正原版bug：第7章建安城老木之枝某情況下會消失
 
 - Tenchi_wo_Kurau_(J)_TownShopSigns.ips<br>
-城鎮中各店鋪門口增加招牌，以增加辨識度
+1.城鎮中各店鋪門口增加招牌，以增加辨識度<br>
+2.修正隊伍人數≦5人時，たいれつ→ならび時顯示異常的bug
 
 - Tenchi_wo_Kurau_(J)_TransferAll.ips<br>
 點選持有物品時，新增ぜんぶ指令，可以一次轉移所有物品給其他武將
