@@ -8,10 +8,11 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 
 以下分別是8個patch的介紹：<br>
 
-- Tenchi_wo_Kurau_(J)_StatusSPDV3.ips<br>
+- Tenchi_wo_Kurau_(J)_StatusSPDV4.ips<br>
 1.讓武將狀態列能夠顯示「速度」這項隱藏屬性<br>
 2.修正原版bug：第8章司馬懿政變事件後，武將狀態畫面的肖像會左右顛倒<br>
 3.修正編成所顯示速度數值錯誤
+4.編成所正確顯示劉備軍9位武將的章節速度加成
 
 - Tenchi_wo_Kurau_(J)_KanjiV3.ips<br>
 1.武將姓名漢字修正為標準字型的繁體中文，例如関羽>關羽<br>
