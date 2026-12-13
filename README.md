@@ -24,7 +24,7 @@ FC天地を喰らう日版(「原版 MD5」 6dcf7bb250156281a3a57abcc4d6bb62) �
 - Tenchi_wo_Kurau_(J)_EncRate0625.ips<br>
 搭配速度1.6倍的patch，因為移動變快導致體感遇敵頻率會變高，可用此遇敵機率x0.625的patch來調整(1.6x0.625剛好等於1，就是原版的遇敵體感)
 
-- Tenchi_wo_Kurau_(J)_PartyQoL.ips
+- Tenchi_wo_Kurau_(J)_PartyQoL.ips<br>
 1.在事件戰役後可於野戰招募賈詡、張郃<br>
 2.修正原版錯誤：第6章武將龐德章節被錯置到第8章<br>
 3.關羽、張飛、呂布、諸葛亮、張苞、關興加入後可離隊，並修正相關事件對話
